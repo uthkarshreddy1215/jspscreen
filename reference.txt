@@ -1,0 +1,3 @@
+See user-provided React artifact — full source pasted in chat.
+Storage keys: jsp3-c (candidates), jsp3-s (submitter), jsp3-crit (criteria), jsp3-auth (login).
+Converted in pages/index.js to Supabase.
